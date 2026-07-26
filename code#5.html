@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retired Marriage Counsellor Reveals a 15-Minute Weekly Ritual</title>
+    
+    <!-- Modern Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- CSS Variables & Reset --- */
+        :root {
+            --color-bg: #FFFFFF;
+            --color-bg-alt: #FAFAFA;
+            --color-text-main: #18181B;
+            --color-text-muted: #71717A;
+            --color-accent: #C2410C;
+            --color-accent-hover: #9A3412;
+            --color-border: #E4E4E7;
+            --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-serif: 'Lora', Georgia, serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            font-size: 1.125rem;
+            line-height: 1.75;
+            color: var(--color-text-main);
+            background-color: var(--color-bg);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* --- Smart Sticky Floating Button --- */
+        .smart-sticky-cta {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 999;
+            background-color: var(--color-accent);
+            color: #FFFFFF;
+            padding: 16px 28px;
+            border-radius: 9999px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            box-shadow: 0 8px 24px rgba(194, 65, 12, 0.3);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            
+            /* Hidden by default */
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            pointer-events: none;
+        }
+
+        .smart-sticky-cta:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 28px rgba(194, 65, 12, 0.4);
+        }
+
+        /* Visible state triggered by JS */
+        .smart-sticky-cta.is-visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+            pointer-events: auto;
+        }
+
+        /* Mobile optimization for the floating button */
+        @media (max-width: 640px) {
+            .smart-sticky-cta {
+                right: 50%;
+                transform: translateX(50%) translateY(20px);
+                width: 90%;
+                text-align: center;
+                justify-content: center;
+                display: flex;
+            }
+            .smart-sticky-cta.is-visible {
+                transform: translateX(50%) translateY(0);
+            }
+        }
+
+        /* --- Layout Container --- */
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 40px 24px 0;
+        }
+
+        /* --- Typography --- */
+        h1, h2, h3, h4 {
+            font-family: var(--font-serif);
+            color: #09090B;
+            line-height: 1.3;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.25rem;
+            letter-spacing: -0.02em;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            margin-top: 3rem;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+        }
+
+        strong {
+            font-weight: 600;
+            color: #000;
+        }
+
+        /* --- Images --- */
+        .content-image {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            border-radius: 12px;
+            margin: 2rem auto;
+            display: block;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+        }
+
+        .image-caption {
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            margin-top: 0.75rem;
+            font-style: italic;
+        }
+
+        /* --- Header Section --- */
+        .site-header {
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 1px solid var(--color-border);
+            margin-bottom: 40px;
+        }
+
+        .category-badge {
+            display: inline-block;
+            background: #FFF7ED;
+            color: var(--color-accent);
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            padding: 6px 12px;
+            border-radius: 9999px;
+            margin-bottom: 12px;
+        }
+
+        .site-branding {
+            font-family: var(--font-serif);
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--color-text-main);
+        }
+
+        .story-meta {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            margin-top: 16px;
+        }
+
+        .dot {
+            color: #D4D4D8;
+        }
+
+        /* --- Article Content Styling --- */
+        .article-body {
+            margin-bottom: 60px;
+        }
+
+        .lead-text {
+            font-size: 1.25rem;
+            color: #3F3F46;
+            font-style: italic;
+            font-family: var(--font-serif);
+            margin-bottom: 2rem;
+        }
+
+        /* Pull Quotes */
+        .pull-quote {
+            position: relative;
+            font-family: var(--font-serif);
+            font-size: 1.35rem;
+            font-style: italic;
+            color: var(--color-text-main);
+            margin: 3rem 0;
+            padding: 24px 28px;
+            background-color: var(--color-bg-alt);
+            border-left: 4px solid var(--color-accent);
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Lists */
+        ul {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        /* --- Product/Guide Section --- */
+        .guide-intro {
+            background-color: var(--color-bg-alt);
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid var(--color-border);
+            margin: 3rem 0;
+        }
+
+        .guide-title {
+            font-size: 1.5rem;
+            color: var(--color-accent);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-list li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+
+        .feature-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--color-accent);
+            font-weight: bold;
+        }
+
+        /* --- Pricing Card --- */
+        .pricing-card {
+            text-align: center;
+            margin: 3rem 0;
+            padding: 2rem;
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            background: #fff;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+        }
+
+        .price-strike {
+            text-decoration: line-through;
+            color: var(--color-text-muted);
+            font-size: 1.1rem;
+        }
+
+        .price-current {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--color-text-main);
+            font-family: var(--font-serif);
+            margin: 8px 0;
+        }
+
+        .scarcity-note {
+            font-size: 0.9rem;
+            color: var(--color-accent);
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        /* --- Buttons --- */
+        .cta-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 18px 24px;
+            background-color: var(--color-accent);
+            color: #FFFFFF;
+            text-align: center;
+            font-size: 1.125rem;
+            font-weight: 600;
+            border-radius: 12px;
+            text-decoration: none;
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 4px 12px rgba(194, 65, 12, 0.15);
+            margin-bottom: 1rem;
+        }
+
+        .cta-button:hover {
+            background-color: var(--color-accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(194, 65, 12, 0.25);
+        }
+
+        .guarantee-text {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        /* --- Bonuses Section --- */
+        .bonuses-section {
+            margin: 3rem 0;
+            padding: 32px;
+            background: linear-gradient(135deg, #FFF7ED 0%, #FFFBF5 100%);
+            border: 2px dashed var(--color-accent);
+            border-radius: 16px;
+        }
+
+        .bonus-item {
+            margin: 24px 0;
+            padding: 20px;
+            background: #FFFFFF;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .bonus-title {
+            font-family: var(--font-serif);
+            font-size: 1.25rem;
+            color: var(--color-accent);
+            margin-bottom: 8px;
+        }
+
+        .bonus-value {
+            font-size: 0.875rem;
+            color: var(--color-text-muted);
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        /* --- Testimonials --- */
+        .testimonials-section {
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--color-border);
+        }
+
+        .testimonial-grid {
+            display: grid;
+            gap: 24px;
+            margin-top: 2rem;
+        }
+
+        .testimonial-card {
+            background: var(--color-bg-alt);
+            padding: 24px;
+            border-radius: 12px;
+            border: 1px solid var(--color-border);
+        }
+
+        .stars {
+            color: #F59E0B;
+            margin-bottom: 12px;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-text {
+            font-size: 1rem;
+            font-style: italic;
+            margin-bottom: 16px;
+            color: #3F3F46;
+        }
+
+        .testimonial-author {
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--color-text-main);
+        }
+
+        .testimonial-location {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            font-weight: 400;
+        }
+
+        /* --- Footer --- */
+        footer {
+            margin-top: 60px;
+            padding: 40px 0;
+            border-top: 1px solid var(--color-border);
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+        }
+
+        /* --- Mobile Tweaks --- */
+        @media (max-width: 600px) {
+            h1 { font-size: 1.85rem; }
+            .guide-intro { padding: 24px; }
+            .container { padding: 0 20px; }
+            .bonuses-section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Smart Sticky Floating Button (Appears on scroll down, hides on scroll up) -->
+    <a href="#buy-now" id="smart-sticky-cta" class="smart-sticky-cta">
+        Get Instant Access →
+    </a>
+
+    <!-- Minimal Editorial Header -->
+    <header class="site-header">
+        <div class="container" style="padding-top: 0;">
+            <span class="category-badge">Marriage & Family</span>
+            <div class="site-branding">Still Standing Together</div>
+            <div class="story-meta">
+                <span class="author">By Amaka</span>
+                <span class="dot">•</span>
+                <span class="date">July 23, 2026</span>
+                <span class="dot">•</span>
+                <span class="read-time">6 min read</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <article class="article-body">
+            <h1>Retired Marriage Counsellor Reveals a 15-Minute Weekly Ritual That Helps Couples Stay Deeply Connected While Waiting for a Baby</h1>
+            
+            <p class="lead-text">You're lying in bed right now, inches away from your spouse, but it feels like miles.</p>
+
+            <p>Another month has passed. Another negative test. Another family gathering where someone asked "So when are you giving us grandchildren?" and your spouse just looked down at their plate and said nothing.</p>
+
+            <p>You used to talk about everything. Now you're both so afraid of saying the wrong thing that you've stopped saying anything at all.</p>
+
+            <p>"Maybe he's stopped caring," you think to yourself.<br>
+            "Maybe she thinks this is all her fault," he wonders in silence.</p>
+
+            <p>The hospital visits are exhausting. The injections hurt. The hope that builds every month only to crash again is breaking something inside you.</p>
+
+            <p><b>But what's breaking even faster is your marriage.</b></p>
+
+            <p>You're not fighting. You're not yelling. You're just... drifting. Like two ships slowly moving away from each other in the dark, both too afraid to turn on the lights and see what's happening.</p>
+
+            <div class="pull-quote">
+                The intimacy has become mechanical. Scheduled around fertile windows. Stripped of romance. Stripped of joy. You miss your husband. You miss your wife.
+            </div>
+
+            <p><strong>Drop everything you are doing now and listen to every word I'm about to say.</strong></p>
+
+            <p>Because I'm about to share with you a simple 15-minute weekly ritual that changed everything for me. This isn't some new-fangled relationship hack from Instagram. This method has been quietly used by couples who made it through the longest, hardest waits; the ones who came out the other side still holding hands.</p>
+
+            <p>It was passed down to me by a man who spent over twenty years sitting across from couples exactly like us.</p>
+
+            <h2>Hi, my name is Amaka.</h2>
+            
+            <p>First thing you should know about me is that I'm NOT a marriage counsellor. I'm not a therapist. I'm not a relationship coach.</p>
+
+            <p>I'm just a 34-year-old woman from Lagos who saw hell for a long time. I'm just a wife who almost lost her husband to silence.</p>
+
+            <!-- Personal Photo 1 -->
+            <img src="amaka_1.png" alt="Amaka and Tunde - Personal Photo" class="content-image">
+            <p class="image-caption">Amaka and Tunde during better days</p>
+
+            <p>My husband Tunde and I got married at 30. We were both ready. We had a good home, stable jobs, and a love that felt unshakeable. We assumed children would come easily. After all, both our families had children without any issues. We thought we'd be pregnant within months.</p>
+
+            <p>Month 6 came and went.<br>
+            Month 12 came and went.<br>
+            Month 24. Month 36.</p>
+
+            <p>Somewhere between the second year and the third year, something quietly died in our home. Not our love, but our connection.</p>
+
+            <p>Tunde stopped asking about my cycle because every time he did, he saw me flinch. He thought he was protecting me from more disappointment.</p>
+
+            <p>I stopped mentioning my hospital appointments because his face would tighten whenever I brought them up. I thought he was irritated with me.</p>
+
+            <p>We were both trying to protect each other. And in doing so, we were starving our marriage of the one thing it needed most: honest words, spoken out loud.</p>
+
+            <h3>The Breaking Point</h3>
+
+            <p>The breaking point came at my cousin's wedding in Ikeja. We were sitting at a table with about ten people. The music was loud, everyone was happy, and then my aunty, loud enough for nearby tables to hear leaned over and asked:</p>
+
+            <p><em>"Amaka, when will you give Chidi his own?"</em></p>
+
+            <p>She said it with a smile. But it cut through me like a knife.</p>
+
+            <p>I looked at Tunde, waiting for him to say something. Anything. To defend me. To shut it down. To remind her that this was our journey, not mine alone.</p>
+
+            <p>He looked down at his plate and said nothing.</p>
+
+            <p>Later, he told me he didn't know what to say in the moment. That he was afraid of making things worse. That he was terrified of saying the wrong thing.</p>
+
+            <p>But in that moment, all I heard was silence. And silence felt like abandonment.</p>
+
+            <p>On the drive home, I said only four words: <strong>"You let her say that."</strong></p>
+
+            <p>That night, I moved to the guest bedroom.</p>
+
+            <p>Two days later, my older sister Chioma called me. She'd been married for fifteen years and had gone through her own fertility journey.</p>
+
+            <div class="pull-quote">
+                "Amaka," she said, "listen to me carefully. Your marriage is not dying because you stopped loving each other. It's starving for honesty, for safety, for a plan."
+            </div>
+
+            <p>She told me about a marriage enrichment weekend at her church in Ikeja. We went reluctantly. During the Q&A session, I broke down. After the session, a gentle, soft-spoken man approached us.</p>
+
+            <p>His name was Mr. Silas Peace. He was 58 years old, a retired Marriage and Family Counsellor. He didn't give me a fertility potion. He didn't tell me to just "pray harder."</p>
+
+            <p>He shared a simple system with us right there in the hallway. No complicated steps. No expensive products. Just two tools:</p>
+
+            <ol>
+                <li><strong>The "State of Us" Weekly Conversation Script</strong> five questions we would ask each other once a week, with one rule: no answer is allowed to be criticised or argued with in the moment.</li>
+                <li><strong>The Family Pressure Response Card</strong> pre-agreed phrases we would use as a team when relatives asked intrusive questions.</li>
+            </ol>
+
+            <p>I didn't believe at first because it was stupidly simple. How could five questions fix three years of silence? But Tunde and I decided to try it.</p>
+
+            <p>Two nights after the wedding incident, still raw, we sat facing each other. Phones away. No distractions.</p>
+
+            <p>Tunde read the first question: <em>"What was one moment this week you felt close to me?"</em></p>
+
+            <p>I struggled to answer. Then question two: <em>"What was one moment this week you felt distant or alone, even if I didn't cause it?"</em></p>
+
+            <p>Then question three: <em>"Is there anything I said or did this week that hurt you, even a little?"</em></p>
+
+            <p>And finally, I said the sentence I had swallowed for a year: <strong>"When you went quiet at the wedding, I felt like I was standing there alone."</strong></p>
+
+            <p>Tunde didn't defend himself. He didn't explain. He just looked me in the eyes and said: <em>"I didn't know what to say. I've been terrified of saying the wrong thing to you for months, so I've been saying nothing at all."</em></p>
+
+            <p>The wall of silence cracked. For the first time in a year, I felt my husband's presence again. Not his physical presence, his emotional presence.</p>
+
+            <!-- Personal Photo 2 -->
+            <img src="amaka_2.png" alt="Amaka and Tunde - Casual Photo" class="content-image">
+            <p class="image-caption">Learning to wait together</p>
+
+            <h2>Introducing: "Waiting Together"</h2>
+
+            <p>After seeing how this saved my marriage, I begged Mr. Peace to let me share his system more widely. He agreed, on one condition: that we made it simple, practical, and accessible.</p>
+
+            <!-- Product Mockup -->
+            <img src="waitingtogether.png" alt="Waiting Together Guide - Product Mockup" class="content-image">
+
+            <div class="guide-intro">
+                <h3 class="guide-title">Waiting Together: A Marriage Protection Guide</h3>
+                <p style="text-align: center; margin-bottom: 24px;">Inside this e-guide, you'll discover:</p>
+                <ul class="feature-list">
+                    <li><strong>The "State of Us" Weekly Conversation Script:</strong> 5 honest, structured questions to rebuild closeness without arguments.</li>
+                    <li><strong>The Family Pressure Response Card:</strong> Exact, pre-agreed phrases to shut down intrusive relatives as a united team.</li>
+                    <li><strong>The Emotional Distance Early Warning Checklist:</strong> A monthly "smoke detector" to catch marital drift before it becomes a crisis.</li>
+                    <li><strong>The Monthly Connection Ritual Planner:</strong> 5 simple ways to reconnect and remember why you chose each other, with zero talk of babies.</li>
+                    <li><strong>The Blame Interruption Technique:</strong> A simple, gentle phrase to stop blame from spiraling into a toxic argument.</li>
+                    <li><strong>Printable Worksheets:</strong> Including "Our Biggest Fears" and "Our Family Boundary Plan".</li>
+                    <li><strong>The 30-Day Marriage Protection Challenge:</strong> Daily micro-actions to rebuild trust, touch, and lightness.</li>
+                </ul>
+            </div>
+
+            <h3>Real Couples. Real Results.</h3>
+
+            <p>I've quietly shared this method with over 200+ couples. Here is what they have to say:</p>
+
+            <div class="testimonials-section">
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"We tried for 4 years. The silence was killing us. This guide gave us the exact words we needed. My husband finally spoke up at our last family gathering and I felt like we were teammates again. Worth every naira!"</p>
+                        <div class="testimonial-author">Chioma & Nnamdi</div>
+                        <div class="testimonial-location">Lagos, Nigeria</div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Abeg, this one no be lie o! We were literally sleeping in separate rooms. The 'State of Us' questions opened up conversation we never thought we could have again. 3 months later, we're closer than we've been in years."</p>
+                        <div class="testimonial-author">Olu & Kemi</div>
+                        <div class="testimonial-location">Abuja, Nigeria</div>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Six years of trying. We stopped treatment last year. This guide helped us grieve together and make the decision as a team. We're adopting now and honestly? Our marriage is stronger than it's ever been."</p>
+                        <div class="testimonial-author">Tunde & Uche</div>
+                        <div class="testimonial-location">Enugu, Nigeria</div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Worth 10x the price. My in-laws were unbearable. Every gathering was torture. The response card gave us exact phrases to use. My husband finally defended me in front of his mother. That one moment healed so much."</p>
+                        <div class="testimonial-author">John & Onyeka</div>
+                        <div class="testimonial-location">Calabar, Nigeria</div>
+                    </div>
+                </div>
+            </div>
+            <div id="buy-now" class="pricing-card">
+                <p class="price-strike">Regular Price: ₦15,000</p>
+                <div class="price-current">₦9,300</div>
+                <p class="scarcity-note">Discounted Offer and bonuses for the First 50 Buyers Only</p>
+                
+                <a href="https://paystack.com/buy/waiting-together-ucnjqz" class="cta-button">Get "Waiting Together" Now</a>
+                
+                <div class="guarantee-text">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                    Secure checkout • Instant PDF Delivery • 60-Day Money-Back Guarantee
+                </div>
+            </div>
+
+            <h3>Wait! I Have a FREE Gift For You...</h3>
+            <p>If you're among the First 50 Buyers, you'll get these amazing BONUSES alongside your package (TODAY ONLY):</p>
+
+            <div class="bonuses-section">
+                <div class="bonus-item">
+                    <img src="intertwined_hands.png" alt="intertwined hands" class="content-image" style="max-width: 400px;">
+                    <h4 class="bonus-title">BONUS 1: Intertwined Hands</h4>
+                    <p class="bonus-value">Value: ₦3,000</p>
+                    <p>A dedicated guide to restoring touch, romance, and emotional safety.</p>
+                </div>
+
+                <div class="bonus-item">
+                    <img src="beautifully_mended.png" alt="beautifully mended" class="content-image" style="max-width: 400px;">
+                    <h4 class="bonus-title">BONUS 2: Beautifully Mended</h4>
+                    <p class="bonus-value">Value: ₦2,500</p>
+                    <p>A compassionate companion for when hope has been broken, using the metaphor of Kintsugi.</p>
+                </div>
+
+                <div style="text-align: center; margin-top: 24px;">
+                    <img src="trio_image.png" alt="Complete Bundle" class="content-image" style="max-width: 500px;">
+                </div>
+            </div>
+
+            <div style="margin-top: 3rem;">
+                <a href="https://paystack.com/buy/waiting-together-ucnjqz" class="cta-button" target="blank">Click Here To Get Instant Access Now!</a>
+            </div>
+
+            <h3>My Risk-Free Promise to You</h3>
+            <p>Download the guide. Sit down with your spouse tonight. Try the "State of Us" conversation. Use the Family Pressure Response Card.</p>
+            <p>Use it for 60 days. If you do not feel more connected, understood, and protected as a team, simply reply to your receipt email. We will issue a full, no-questions-asked refund.</p>
+            <p>You have nothing to lose, and your marriage has everything to gain.</p>
+
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Disclaimer:</strong> This guide offers relationship and emotional support guidance only. It is not a medical, fertility, or psychological treatment resource. Couples experiencing significant relationship distress or seeking fertility treatment are encouraged to also consult a licensed marriage counsellor or medical professional.</p>
+            <p>&copy; 2026 Still Standing Together. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Smart Scroll Behavior Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const stickyBtn = document.getElementById('smart-sticky-cta');
+            let lastScrollY = window.scrollY;
+            const scrollThreshold = 400; // Only start showing after scrolling past the hero section
+
+            window.addEventListener('scroll', () => {
+                const currentScrollY = window.scrollY;
+
+                // If scrolling DOWN and past the threshold, show the button
+                if (currentScrollY > lastScrollY && currentScrollY > scrollThreshold) {
+                    stickyBtn.classList.add('is-visible');
+                } 
+                // If scrolling UP, hide the button
+                else if (currentScrollY < lastScrollY) {
+                    stickyBtn.classList.remove('is-visible');
+                }
+
+                lastScrollY = currentScrollY;
+            }, { passive: true }); // passive: true improves scroll performance
+        });
+    </script>
+
+</body>
+</html>
